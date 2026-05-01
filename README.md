@@ -50,7 +50,7 @@ When I'm not writing code, I'm competing on Codeforces Div. 2 rounds, sharpening
 ### Featured projects
 
 #### [Freelance Services Marketplace](https://github.com/WLF225/Freelance-Services-Marketplace-website) `2025–2026`
-> PHP · MySQL · JavaScript · HTML/CSS · PDO
+> PHP · MySQL · HTML/CSS · PDO
 
 Full-stack marketplace with role-based access for clients and freelancers across 15+ pages. Features multi-step checkout, file attachments, a 6-status order lifecycle, and revision workflows — all backed by a normalized 8-table database with full-text search.
 
@@ -72,19 +72,6 @@ Lossless compression engine achieving up to 60% size reduction on text files usi
 
 ---
 
-#### Other repositories
-
-| Repo | Description |
-|------|-------------|
-| [Simple-Social-media-platforms](https://github.com/WLF225) | Social media platform — Java OOP |
-| [Simple-Warehouse-Management-System](https://github.com/WLF225) | Warehouse system — Java OOP |
-| [Simple-Cinema-Management-System](https://github.com/WLF225) | Cinema management — Java OOP |
-| [HashAVL](https://github.com/WLF225) | Custom AVL + Hash data structure — Java |
-| [QuadraticHash](https://github.com/WLF225) | Quadratic probing hash table — Java |
-| [Computer-Science-problem-solving-contests](https://github.com/WLF225) | Competitive programming solutions |
-
----
-
 ### Competitive programming
 
 | | |
@@ -98,15 +85,6 @@ Lossless compression engine achieving up to 60% size reduction on text files usi
 | **CAC Intermediate Certificate** | Certified competitive programmer |
 
 Specializations: greedy · binary search · advanced data structures · number theory
-
----
-
-### GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=WLF225&show_icons=true&theme=default&hide_border=true&count_private=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WLF225&layout=compact&theme=default&hide_border=true" height="150" />
-</p>
 
 ---
 
