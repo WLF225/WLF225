@@ -19,13 +19,16 @@
 ### Projects
 
 **[Freelance Services Marketplace](https://github.com/WLF225/Freelance-Services-Marketplace-website)**
-Full-stack marketplace — role-based auth, 6-status order lifecycle, 8-table DB, bcrypt + rate-limiting security · `PHP` `MySQL` `JS`
+Full-stack marketplace — role-based auth, 6-status order lifecycle, 8-table DB, bcrypt + rate-limiting security · `PHP` `MySQL` `HTML` `CSS`
 
 **[Graph Shortest-Path Visualizer](https://github.com/WLF225/Directed-Dijkstra-algorithm)**
 Dijkstra from scratch with custom MinHeap (O log V), animated JavaFX UI, 100+ node graphs in under 100ms · `Java` `JavaFX`
 
 **[Huffman File Compression Tool](https://github.com/WLF225/Huffman-encoding-and-decoding)**
 Lossless compression up to 60% reduction, bit-level precision, tabbed UI with frequency analysis · `Java` `JavaFX`
+
+**[Flutter Password Manager](https://github.com/WLF225/Flutter-password-manager)**
+Implemented secure local credential storage with CRUD operations for managing passwords across multiple accounts. `Dart` `Flutter`
 
 ---
 
